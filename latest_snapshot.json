@@ -1,36 +1,254 @@
 {
-  "updated_at": "2026-12-24T06:58:30.573472+00:00",
+  "updated_at": "2026-12-25T07:18:28.657791+00:00",
   "period": {
-    "today": "2026-12-24",
-    "yesterday": "2026-12-23",
-    "day_before": "2026-12-22"
+    "today": "2026-12-25",
+    "yesterday": "2026-12-24",
+    "day_before": "2026-12-23"
   },
   "totals": {
     "yesterday": {
-      "leads": 10,
-      "cost": 27156.713,
-      "visits": 125,
-      "impressions": 11505,
-      "clicks": 105,
-      "cpl": 2715.6713,
-      "ctr": 1.086484137331595,
-      "cpc": 217.253704,
-      "cr": 8.0
+      "leads": 12,
+      "cost": 46004.224,
+      "visits": 144,
+      "impressions": 10946,
+      "clicks": 125,
+      "cpl": 3833.6853333333333,
+      "ctr": 1.3155490590169925,
+      "cpc": 319.4737777777778,
+      "cr": 8.333333333333332
     },
     "day_before": {
-      "leads": 13,
-      "cost": 24223.464999999997,
-      "visits": 122,
-      "impressions": 10471,
-      "clicks": 97,
-      "cpl": 1863.3434615384613,
-      "ctr": 1.1651227198930378,
-      "cpc": 198.55299180327867,
-      "cr": 10.655737704918032
+      "leads": 10,
+      "cost": 27167.609,
+      "visits": 125,
+      "impressions": 11512,
+      "clicks": 105,
+      "cpl": 2716.7609,
+      "ctr": 1.085823488533704,
+      "cpc": 217.340872,
+      "cr": 8.0
     }
   },
   "channels": {
     "yesterday": [
+      {
+        "key": "google3",
+        "channel": "Google Ads 1",
+        "visits": 42,
+        "leads": 1,
+        "cost": 30369.377,
+        "impressions": 515,
+        "clicks": 39,
+        "sub": [
+          {
+            "name": "Поисковые партнеры",
+            "visits": 0,
+            "leads": 0,
+            "cost": 0
+          },
+          {
+            "name": "Поиск",
+            "visits": 42,
+            "leads": 1,
+            "cost": 30369.377
+          }
+        ],
+        "cpl": 30369.377,
+        "ctr": 8.155339805825243,
+        "cpc": 723.0804047619048
+      },
+      {
+        "key": "direct6",
+        "channel": "Яндекс.Директ",
+        "visits": 95,
+        "leads": 0,
+        "cost": 15634.847,
+        "impressions": 10431,
+        "clicks": 86,
+        "sub": [
+          {
+            "name": "РСЯ",
+            "visits": 83,
+            "leads": 0,
+            "cost": 942.617
+          },
+          {
+            "name": "Поиск",
+            "visits": 12,
+            "leads": 0,
+            "cost": 14692.23
+          }
+        ],
+        "cpl": null,
+        "ctr": 0.9107468123861567,
+        "cpc": 164.57733684210527
+      },
+      {
+        "key": "прямые визиты",
+        "channel": "Прямые визиты",
+        "visits": 3,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": 0.0
+      },
+      {
+        "key": "seo",
+        "channel": "SEO",
+        "visits": 3,
+        "leads": 0,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [
+          {
+            "name": "Google",
+            "visits": 3,
+            "leads": 0,
+            "cost": 0
+          }
+        ],
+        "cpl": null,
+        "ctr": null,
+        "cpc": 0.0
+      },
+      {
+        "key": ":utm:google",
+        "channel": "google",
+        "visits": 1,
+        "leads": 0,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [
+          {
+            "name": "cpc",
+            "visits": 1,
+            "leads": 0,
+            "cost": 0
+          }
+        ],
+        "cpl": null,
+        "ctr": null,
+        "cpc": 0.0
+      },
+      {
+        "key": "pumping stations google yandex ads",
+        "channel": "pumping stations google yandex ads",
+        "visits": 0,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      },
+      {
+        "key": "конечный заказчик напрямую",
+        "channel": "конечный заказчик напрямую",
+        "visits": 0,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      },
+      {
+        "key": "проектировщик",
+        "channel": "проектировщик",
+        "visits": 0,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      },
+      {
+        "key": "google ads",
+        "channel": "google ads",
+        "visits": 0,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      },
+      {
+        "key": "facebook",
+        "channel": "facebook",
+        "visits": 0,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      },
+      {
+        "key": "nosource-proxylead",
+        "channel": "Некорректно настроенная интеграция",
+        "visits": 0,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      },
+      {
+        "key": "facebook10",
+        "channel": "Facebook 2",
+        "visits": 0,
+        "leads": 3,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [
+          {
+            "name": "NS/lead/11/2026",
+            "visits": 0,
+            "leads": 3,
+            "cost": 0
+          }
+        ],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      },
+      {
+        "key": "instagram",
+        "channel": "instagram",
+        "visits": 0,
+        "leads": 1,
+        "cost": 0,
+        "impressions": 0,
+        "clicks": 0,
+        "sub": [],
+        "cpl": 0.0,
+        "ctr": null,
+        "cpc": null
+      }
+    ],
+    "day_before": [
       {
         "key": "google3",
         "channel": "Google Ads 1",
@@ -62,15 +280,15 @@
         "channel": "Яндекс.Директ",
         "visits": 71,
         "leads": 0,
-        "cost": 4559.535,
-        "impressions": 10986,
+        "cost": 4570.431,
+        "impressions": 10993,
         "clicks": 62,
         "sub": [
           {
             "name": "РСЯ",
             "visits": 64,
             "leads": 0,
-            "cost": 590.665
+            "cost": 601.561
           },
           {
             "name": "Поиск",
@@ -80,8 +298,8 @@
           }
         ],
         "cpl": null,
-        "ctr": 0.6462770799198981,
-        "cpc": 64.2188028169014
+        "ctr": 0.6458655508050578,
+        "cpc": 64.3722676056338
       },
       {
         "key": "прямые визиты",
@@ -181,332 +399,75 @@
         "ctr": null,
         "cpc": null
       }
-    ],
-    "day_before": [
-      {
-        "key": "google3",
-        "channel": "Google Ads 1",
-        "visits": 41,
-        "leads": 2,
-        "cost": 19547.564,
-        "impressions": 524,
-        "clicks": 35,
-        "sub": [
-          {
-            "name": "Поисковые партнеры",
-            "visits": 0,
-            "leads": 0,
-            "cost": 0
-          },
-          {
-            "name": "Поиск",
-            "visits": 41,
-            "leads": 2,
-            "cost": 19547.564
-          }
-        ],
-        "cpl": 9773.782,
-        "ctr": 7.8244274809160315,
-        "cpc": 476.76985365853653
-      },
-      {
-        "key": "direct6",
-        "channel": "Яндекс.Директ",
-        "visits": 66,
-        "leads": 0,
-        "cost": 4675.901,
-        "impressions": 9947,
-        "clicks": 62,
-        "sub": [
-          {
-            "name": "РСЯ",
-            "visits": 60,
-            "leads": 0,
-            "cost": 658.171
-          },
-          {
-            "name": "Поиск",
-            "visits": 6,
-            "leads": 0,
-            "cost": 4017.73
-          }
-        ],
-        "cpl": null,
-        "ctr": 0.6635166381823665,
-        "cpc": 70.84698484848485
-      },
-      {
-        "key": "прямые визиты",
-        "channel": "Прямые визиты",
-        "visits": 2,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": 0.0
-      },
-      {
-        "key": ":utm:chatgpt.com",
-        "channel": "chatgpt.com",
-        "visits": 1,
-        "leads": 0,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": null,
-        "ctr": null,
-        "cpc": 0.0
-      },
-      {
-        "key": "seo",
-        "channel": "SEO",
-        "visits": 6,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [
-          {
-            "name": "Google",
-            "visits": 4,
-            "leads": 0,
-            "cost": 0
-          },
-          {
-            "name": "Яндекс",
-            "visits": 2,
-            "leads": 1,
-            "cost": 0
-          }
-        ],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": 0.0
-      },
-      {
-        "key": ":utm:ig",
-        "channel": "ig",
-        "visits": 1,
-        "leads": 0,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [
-          {
-            "name": "social",
-            "visits": 1,
-            "leads": 0,
-            "cost": 0
-          }
-        ],
-        "cpl": null,
-        "ctr": null,
-        "cpc": 0.0
-      },
-      {
-        "key": ":utm:google",
-        "channel": "google",
-        "visits": 5,
-        "leads": 0,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [
-          {
-            "name": "cpc",
-            "visits": 5,
-            "leads": 0,
-            "cost": 0
-          }
-        ],
-        "cpl": null,
-        "ctr": null,
-        "cpc": 0.0
-      },
-      {
-        "key": "входящий звонок с сайта",
-        "channel": "входящий звонок с сайта",
-        "visits": 0,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      },
-      {
-        "key": "boilers google yandex ads",
-        "channel": "boilers google yandex ads",
-        "visits": 0,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      },
-      {
-        "key": "boilers outgoing calls",
-        "channel": "boilers outgoing calls",
-        "visits": 0,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      },
-      {
-        "key": "конечный заказчик напрямую",
-        "channel": "конечный заказчик напрямую",
-        "visits": 0,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      },
-      {
-        "key": "проектировщик",
-        "channel": "проектировщик",
-        "visits": 0,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      },
-      {
-        "key": "google ads",
-        "channel": "google ads",
-        "visits": 0,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      },
-      {
-        "key": "seo сайт",
-        "channel": "seo сайт",
-        "visits": 0,
-        "leads": 2,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      },
-      {
-        "key": "facebook10",
-        "channel": "Facebook 2",
-        "visits": 0,
-        "leads": 1,
-        "cost": 0,
-        "impressions": 0,
-        "clicks": 0,
-        "sub": [
-          {
-            "name": "NS/lead/11/2026",
-            "visits": 0,
-            "leads": 1,
-            "cost": 0
-          }
-        ],
-        "cpl": 0.0,
-        "ctr": null,
-        "cpc": null
-      }
     ]
   },
   "channel_baselines": [
     {
       "channel": "Google Ads 1",
-      "history_days_available": 90,
+      "history_days_available": 89,
       "baseline_confidence": "high",
       "metrics": {
         "visits": {
-          "mean_7d": 37.714285714285715,
-          "mean_28d": 38.714285714285715,
-          "std_28d": 13.077708324720163,
-          "trend_14v14_pct": 8.46153846153845,
-          "yesterday": 47,
-          "z_28d": 0.6335754002138277
+          "mean_7d": 38.857142857142854,
+          "mean_28d": 38.42857142857143,
+          "std_28d": 12.959848454271057,
+          "trend_14v14_pct": 4.174573055028457,
+          "yesterday": 42,
+          "z_28d": 0.27557641464947585
         },
         "leads": {
-          "mean_7d": 1.0,
-          "mean_28d": 1.2857142857142858,
-          "std_28d": 1.5600841111499193,
-          "trend_14v14_pct": -36.36363636363637,
-          "yesterday": 5,
-          "z_28d": 2.380824013102703
+          "mean_7d": 1.1428571428571428,
+          "mean_28d": 1.1785714285714286,
+          "std_28d": 1.3892063129334604,
+          "trend_14v14_pct": -26.315789473684216,
+          "yesterday": 1,
+          "z_28d": -0.12854205088829146
         },
         "cost": {
-          "mean_7d": 17022.464714285714,
-          "mean_28d": 20471.94317857143,
-          "std_28d": 8868.527219366964,
-          "trend_14v14_pct": 8.179967988086311,
-          "yesterday": 22597.178,
-          "z_28d": 0.23963785292190484
+          "mean_7d": 17682.929,
+          "mean_28d": 20094.912892857137,
+          "std_28d": 8666.03841149632,
+          "trend_14v14_pct": 4.41255212295635,
+          "yesterday": 30369.377,
+          "z_28d": 1.1856010346680226
         },
         "impressions": {
-          "mean_7d": 384.14285714285717,
-          "mean_28d": 433.0357142857143,
-          "std_28d": 151.9923200162276,
-          "trend_14v14_pct": -8.391276864728196,
-          "yesterday": 519,
-          "z_28d": 0.5655830880475254
+          "mean_7d": 393.0,
+          "mean_28d": 430.85714285714283,
+          "std_28d": 150.1561444792311,
+          "trend_14v14_pct": -12.08722741433021,
+          "yesterday": 515,
+          "z_28d": 0.5603690573880938
         },
         "clicks": {
-          "mean_7d": 35.714285714285715,
-          "mean_28d": 35.285714285714285,
-          "std_28d": 12.619377054699541,
-          "trend_14v14_pct": 12.931034482758616,
-          "yesterday": 43,
-          "z_28d": 0.611304795858593
+          "mean_7d": 36.142857142857146,
+          "mean_28d": 35.035714285714285,
+          "std_28d": 12.597713322360569,
+          "trend_14v14_pct": 6.09243697478991,
+          "yesterday": 39,
+          "z_28d": 0.3146829597439105
         }
       },
       "cpl_pooled": {
-        "value_28d": 15922.622472222221,
-        "value_7d": 17022.464714285714,
-        "leads_n_28d": 36,
+        "value_28d": 17050.229121212116,
+        "value_7d": 15472.562875,
+        "leads_n_28d": 33,
         "low_volume_flag": true,
-        "yesterday_cpl": 4519.4356
+        "yesterday_cpl": 30369.377
       }
     },
     {
       "channel": "Яндекс.Директ",
-      "history_days_available": 90,
+      "history_days_available": 89,
       "baseline_confidence": "high",
       "metrics": {
         "visits": {
-          "mean_7d": 72.85714285714286,
-          "mean_28d": 71.0,
-          "std_28d": 15.436848651726049,
-          "trend_14v14_pct": 1.8274111675126787,
-          "yesterday": 71,
-          "z_28d": 0.0
+          "mean_7d": 71.14285714285714,
+          "mean_28d": 71.85714285714286,
+          "std_28d": 14.398339116445664,
+          "trend_14v14_pct": -1.3820335636722605,
+          "yesterday": 95,
+          "z_28d": 1.6073282449934492
         },
         "leads": {
           "mean_7d": 0.42857142857142855,
@@ -517,33 +478,33 @@
           "z_28d": -0.41058667608851934
         },
         "cost": {
-          "mean_7d": 4876.945714285714,
-          "mean_28d": 7067.940785714285,
-          "std_28d": 4664.1269413146565,
-          "trend_14v14_pct": -12.195954756329803,
-          "yesterday": 4559.535,
-          "z_28d": -0.5378082151870532
+          "mean_7d": 4974.004571428572,
+          "mean_28d": 6967.381178571428,
+          "std_28d": 4684.961810285805,
+          "trend_14v14_pct": -17.184420574651778,
+          "yesterday": 15634.847,
+          "z_28d": 1.850061147221991
         },
         "impressions": {
-          "mean_7d": 9369.57142857143,
-          "mean_28d": 12096.464285714286,
-          "std_28d": 4497.983815676159,
-          "trend_14v14_pct": -12.066650390625004,
-          "yesterday": 10986,
-          "z_28d": -0.24688045382558937
+          "mean_7d": 9017.42857142857,
+          "mean_28d": 12087.535714285714,
+          "std_28d": 4502.140137033949,
+          "trend_14v14_pct": -15.585172753872731,
+          "yesterday": 10431,
+          "z_28d": -0.36794405857323104
         },
         "clicks": {
-          "mean_7d": 65.71428571428571,
-          "mean_28d": 64.32142857142857,
-          "std_28d": 15.26082753794358,
-          "trend_14v14_pct": 3.043968432919969,
-          "yesterday": 62,
-          "z_28d": -0.15211682103455482
+          "mean_7d": 64.0,
+          "mean_28d": 65.25,
+          "std_28d": 14.229924129830795,
+          "trend_14v14_pct": -0.5458515283842857,
+          "yesterday": 86,
+          "z_28d": 1.458194703687906
         }
       },
       "cpl_pooled": {
-        "value_28d": 19790.2342,
-        "value_7d": 11379.539999999999,
+        "value_28d": 19508.667299999997,
+        "value_7d": 11606.010666666667,
         "leads_n_28d": 10,
         "low_volume_flag": true,
         "yesterday_cpl": null
@@ -551,24 +512,24 @@
     },
     {
       "channel": "Прямые визиты",
-      "history_days_available": 90,
+      "history_days_available": 89,
       "baseline_confidence": "high",
       "metrics": {
         "visits": {
-          "mean_7d": 7.0,
-          "mean_28d": 7.428571428571429,
-          "std_28d": 2.8600514295890163,
-          "trend_14v14_pct": -12.612612612612612,
+          "mean_7d": 6.285714285714286,
+          "mean_28d": 7.285714285714286,
+          "std_28d": 3.028960741674143,
+          "trend_14v14_pct": -17.85714285714286,
           "yesterday": 3,
-          "z_28d": -1.5484237041177282
+          "z_28d": -1.414912457183423
         },
         "leads": {
-          "mean_7d": 0.42857142857142855,
-          "mean_28d": 0.35714285714285715,
-          "std_28d": 0.6214848238238697,
-          "trend_14v14_pct": 133.33333333333331,
-          "yesterday": 0,
-          "z_28d": -0.5746606247686464
+          "mean_7d": 0.5714285714285714,
+          "mean_28d": 0.39285714285714285,
+          "std_28d": 0.6288900106557948,
+          "trend_14v14_pct": 75.00000000000001,
+          "yesterday": 1,
+          "z_28d": 0.9654197822441797
         },
         "cost": {
           "mean_7d": 0.0,
@@ -598,129 +559,157 @@
       "cpl_pooled": {
         "value_28d": 0.0,
         "value_7d": 0.0,
-        "leads_n_28d": 10,
-        "low_volume_flag": true,
-        "yesterday_cpl": null
-      }
-    },
-    {
-      "channel": "SEO",
-      "history_days_available": 90,
-      "baseline_confidence": "high",
-      "metrics": {
-        "visits": {
-          "mean_7d": 7.714285714285714,
-          "mean_28d": 5.5,
-          "std_28d": 4.281744192888376,
-          "trend_14v14_pct": 52.459016393442646,
-          "yesterday": 4,
-          "z_28d": -0.35032452487268534
-        },
-        "leads": {
-          "mean_7d": 0.42857142857142855,
-          "mean_28d": 0.21428571428571427,
-          "std_28d": 0.41785544701867255,
-          "trend_14v14_pct": 0.0,
-          "yesterday": 0,
-          "z_28d": -0.5128225940683706
-        },
-        "cost": {
-          "mean_7d": 0.0,
-          "mean_28d": 0.0,
-          "std_28d": 0.0,
-          "trend_14v14_pct": null,
-          "yesterday": 0,
-          "z_28d": 0.0
-        },
-        "impressions": {
-          "mean_7d": 0.0,
-          "mean_28d": 0.0,
-          "std_28d": 0.0,
-          "trend_14v14_pct": null,
-          "yesterday": 0,
-          "z_28d": 0.0
-        },
-        "clicks": {
-          "mean_7d": 0.0,
-          "mean_28d": 0.0,
-          "std_28d": 0.0,
-          "trend_14v14_pct": null,
-          "yesterday": 0,
-          "z_28d": 0.0
-        }
-      },
-      "cpl_pooled": {
-        "value_28d": 0.0,
-        "value_7d": 0.0,
-        "leads_n_28d": 6,
-        "low_volume_flag": true,
-        "yesterday_cpl": null
-      }
-    },
-    {
-      "channel": "boilers google yandex ads",
-      "history_days_available": 90,
-      "baseline_confidence": "high",
-      "metrics": {
-        "visits": {
-          "mean_7d": 0.0,
-          "mean_28d": 0.0,
-          "std_28d": 0.0,
-          "trend_14v14_pct": null,
-          "yesterday": 0,
-          "z_28d": 0.0
-        },
-        "leads": {
-          "mean_7d": 1.2857142857142858,
-          "mean_28d": 1.4285714285714286,
-          "std_28d": 0.6341264874742282,
-          "trend_14v14_pct": -18.181818181818173,
-          "yesterday": 2,
-          "z_28d": 0.9011271137791655
-        },
-        "cost": {
-          "mean_7d": 0.0,
-          "mean_28d": 0.0,
-          "std_28d": 0.0,
-          "trend_14v14_pct": null,
-          "yesterday": 0,
-          "z_28d": 0.0
-        },
-        "impressions": {
-          "mean_7d": 0.0,
-          "mean_28d": 0.0,
-          "std_28d": 0.0,
-          "trend_14v14_pct": null,
-          "yesterday": 0,
-          "z_28d": 0.0
-        },
-        "clicks": {
-          "mean_7d": 0.0,
-          "mean_28d": 0.0,
-          "std_28d": 0.0,
-          "trend_14v14_pct": null,
-          "yesterday": 0,
-          "z_28d": 0.0
-        }
-      },
-      "cpl_pooled": {
-        "value_28d": 0.0,
-        "value_7d": 0.0,
-        "leads_n_28d": 40,
+        "leads_n_28d": 11,
         "low_volume_flag": true,
         "yesterday_cpl": 0.0
       }
     },
     {
-      "channel": "boilers outgoing calls",
+      "channel": "SEO",
+      "history_days_available": 89,
+      "baseline_confidence": "high",
+      "metrics": {
+        "visits": {
+          "mean_7d": 7.857142857142857,
+          "mean_28d": 5.571428571428571,
+          "std_28d": 4.2724662964110385,
+          "trend_14v14_pct": 47.61904761904763,
+          "yesterday": 3,
+          "z_28d": -0.601860469581381
+        },
+        "leads": {
+          "mean_7d": 0.5714285714285714,
+          "mean_28d": 0.25,
+          "std_28d": 0.44095855184409843,
+          "trend_14v14_pct": 33.33333333333333,
+          "yesterday": 0,
+          "z_28d": -0.5669467095138409
+        },
+        "cost": {
+          "mean_7d": 0.0,
+          "mean_28d": 0.0,
+          "std_28d": 0.0,
+          "trend_14v14_pct": null,
+          "yesterday": 0,
+          "z_28d": 0.0
+        },
+        "impressions": {
+          "mean_7d": 0.0,
+          "mean_28d": 0.0,
+          "std_28d": 0.0,
+          "trend_14v14_pct": null,
+          "yesterday": 0,
+          "z_28d": 0.0
+        },
+        "clicks": {
+          "mean_7d": 0.0,
+          "mean_28d": 0.0,
+          "std_28d": 0.0,
+          "trend_14v14_pct": null,
+          "yesterday": 0,
+          "z_28d": 0.0
+        }
+      },
+      "cpl_pooled": {
+        "value_28d": 0.0,
+        "value_7d": 0.0,
+        "leads_n_28d": 7,
+        "low_volume_flag": true,
+        "yesterday_cpl": null
+      }
+    },
+    {
+      "channel": "google",
+      "history_days_available": 90,
+      "baseline_confidence": "high",
+      "metrics": {
+        "visits": {
+          "mean_7d": 3.0,
+          "mean_28d": 2.9285714285714284,
+          "std_28d": 3.0420335721303693,
+          "trend_14v14_pct": 41.1764705882353,
+          "yesterday": 1,
+          "z_28d": -0.6339744065417492
+        },
+        "leads": {
+          "mean_7d": 0.0,
+          "mean_28d": 0.0,
+          "std_28d": 0.0,
+          "trend_14v14_pct": null,
+          "yesterday": 0,
+          "z_28d": 0.0
+        },
+        "cost": {
+          "mean_7d": 0.0,
+          "mean_28d": 0.0,
+          "std_28d": 0.0,
+          "trend_14v14_pct": null,
+          "yesterday": 0,
+          "z_28d": 0.0
+        },
+        "impressions": {
+          "mean_7d": 0.0,
+          "mean_28d": 0.0,
+          "std_28d": 0.0,
+          "trend_14v14_pct": null,
+          "yesterday": 0,
+          "z_28d": 0.0
+        },
+        "clicks": {
+          "mean_7d": 0.0,
+          "mean_28d": 0.0,
+          "std_28d": 0.0,
+          "trend_14v14_pct": null,
+          "yesterday": 0,
+          "z_28d": 0.0
+        }
+      },
+      "cpl_pooled": {
+        "value_28d": null,
+        "value_7d": null,
+        "leads_n_28d": 0,
+        "low_volume_flag": true,
+        "yesterday_cpl": null
+      }
+    },
+    {
+      "channel": "pumping stations google yandex ads",
+      "baseline_confidence": "medium",
+      "yesterday_leads": 1,
+      "yesterday_cost": 0,
+      "cpl_28d": 0.0
+    },
+    {
+      "channel": "конечный заказчик напрямую",
       "baseline_confidence": "high",
       "yesterday_leads": 1,
       "yesterday_cost": 0,
       "cpl_28d": 0.0
     },
     {
-      "channel": "whatsapp",
+      "channel": "проектировщик",
+      "baseline_confidence": "medium",
+      "yesterday_leads": 1,
+      "yesterday_cost": 0,
+      "cpl_28d": 0.0
+    },
+    {
+      "channel": "google ads",
       "baseline_confidence": "high",
+      "yesterday_leads": 1,
+      "yesterday_cost": 0,
+      "cpl_28d": 0.0
+    },
+    {
+      "channel": "facebook",
+      "baseline_confidence": "medium",
+      "yesterday_leads": 1,
+      "yesterday_cost": 0,
+      "cpl_28d": 0.0
+    },
+    {
+      "channel": "Некорректно настроенная интеграция",
+      "baseline_confidence": "low",
       "yesterday_leads": 1,
       "yesterday_cost": 0,
       "cpl_28d": 0.0
@@ -728,32 +717,39 @@
     {
       "channel": "Facebook 2",
       "baseline_confidence": "high",
+      "yesterday_leads": 3,
+      "yesterday_cost": 0,
+      "cpl_28d": 0.0
+    },
+    {
+      "channel": "instagram",
+      "baseline_confidence": "medium",
       "yesterday_leads": 1,
       "yesterday_cost": 0,
       "cpl_28d": 0.0
     }
   ],
   "best_channel": {
-    "key": "boilers google yandex ads",
-    "channel": "boilers google yandex ads",
-    "visits": 0,
-    "leads": 2,
+    "key": "прямые визиты",
+    "channel": "Прямые визиты",
+    "visits": 3,
+    "leads": 1,
     "cost": 0,
     "impressions": 0,
     "clicks": 0,
     "sub": [],
     "cpl": 0.0,
     "ctr": null,
-    "cpc": null
+    "cpc": 0.0
   },
   "worst_channel": {
     "key": "google3",
     "channel": "Google Ads 1",
-    "visits": 47,
-    "leads": 5,
-    "cost": 22597.178,
-    "impressions": 519,
-    "clicks": 43,
+    "visits": 42,
+    "leads": 1,
+    "cost": 30369.377,
+    "impressions": 515,
+    "clicks": 39,
     "sub": [
       {
         "name": "Поисковые партнеры",
@@ -763,78 +759,79 @@
       },
       {
         "name": "Поиск",
-        "visits": 47,
-        "leads": 5,
-        "cost": 22597.178
+        "visits": 42,
+        "leads": 1,
+        "cost": 30369.377
       }
     ],
-    "cpl": 4519.4356,
-    "ctr": 9.05587668593449,
-    "cpc": 480.79102127659576
+    "cpl": 30369.377,
+    "ctr": 8.155339805825243,
+    "cpc": 723.0804047619048
   },
   "no_leads_spend_channels": [
     {
       "key": "direct6",
       "channel": "Яндекс.Директ",
-      "visits": 71,
+      "visits": 95,
       "leads": 0,
-      "cost": 4559.535,
-      "impressions": 10986,
-      "clicks": 62,
+      "cost": 15634.847,
+      "impressions": 10431,
+      "clicks": 86,
       "sub": [
         {
           "name": "РСЯ",
-          "visits": 64,
+          "visits": 83,
           "leads": 0,
-          "cost": 590.665
+          "cost": 942.617
         },
         {
           "name": "Поиск",
-          "visits": 7,
+          "visits": 12,
           "leads": 0,
-          "cost": 3968.87
+          "cost": 14692.23
         }
       ],
       "cpl": null,
-      "ctr": 0.6462770799198981,
-      "cpc": 64.2188028169014
+      "ctr": 0.9107468123861567,
+      "cpc": 164.57733684210527
     }
   ],
   "analysis": {
-    "what_happened": "Вчера: 10 лидов, расход 27 157₸, CPL 2 716₸. Позавчера: 13 лидов, расход 24 223₸, CPL 1 863₸. Лидов стало меньше (-3, -23%), расход вырос (+12%), в итоге CPL вырос на 46% (с 1 863₸ до 2 716₸). Визиты, показы и клики почти не изменились (125 vs 122 визитов, 105 vs 97 кликов), CTR и CPC тоже стабильны. То есть трафик держится на том же уровне, а конверсия в лид просела: CR упал с 10,7% до 8,0%.\n\nПо каналам вчера основной расход и лиды дал Google Ads 1 (Поиск): 22 597₸, 5 лидов, CPL 4 519₸ — это в 2,8 раза выше 28-дневного среднего CPL канала (15 923₸... тут наоборот ниже среднего, но количество лидов (5) заметно выше обычного — z_28d по лидам +2.38, то есть статистически аномальный всплеск лидов за вчера, хотя CPL при этом получился даже ниже многодневного среднего). Яндекс.Директ потратил 4 560₸, дал 0 лидов (вчера и позавчера, видимо, похожая картина — исторически у канала и так низкая конверсия, 0.36 лида/день в среднем). Остальные лиды (4 шт.) пришли бесплатно/без привязки к расходу: boilers google yandex ads (2), outgoing calls (1), whatsapp (1), Facebook 2 (1) — эти каналы по CPL всегда 0, это не рекламные расходы, а прочие источники.",
-    "why": "Рост CPL объясняется комбинацией: (1) расход вырос в основном за счёт Google Ads (22 597₸ против обычных ~17-20 тыс₸/день), (2) при этом платный Яндекс.Директ вообще не дал лидов, просто «сжигая» 4 560₸, (3) общий CR по сайту упал с 10,7% до 8,0% — при том же трафике конверсия в заявку снизилась, что может указывать на качество лидов/настройки форм/изменения в кампаниях, а не на падение интереса аудитории. Данных по Google Ads и Яндекс.Директ всего 10-40 лидов за 28 дней (low_volume_flag=true), поэтому выводы по конкретным цифрам CPL нужно делать осторожно — статистика ещё не очень устойчива.",
+    "what_happened": "Вчера: 12 лидов, расход 46 004₸, CPL 3 834₸. Позавчера: 10 лидов, расход 27 168₸, CPL 2 717₸. Расход вырос на +69%, лиды на +20%, в итоге CPL вырос на +41%. Визиты выросли с 125 до 144 (+15%), клики со 105 до 125 (+19%), CTR вырос с 1,09% до 1,32%, CPC — с 217₸ до 319₸ (+47%).\n\nОсновной источник роста расхода — канал Google Ads 1 (Поиск): расход подскочил до 30 369₸ при всего 1 лиде (CPL=30 369₸), это z=+1,19 от 28-дневной нормы (среднее ~20 095₸), т.е. заметное, но не экстремальное отклонение. CPC по каналу вырос до 723₸ против обычного уровня — расход почти удвоился, а лиды не выросли пропорционально.\nЯндекс.Директ тоже дал всплеск расхода (15 635₸ против обычных ~6 967₸, z=+1,85) и при этом 0 лидов за день — визиты и клики выше нормы (z≈1,5-1,6), а конверсия в лиды просела.\nОстальные лиды (7 из 12) пришли с нулевой стоимостью через прочие источники (прямые визиты, Facebook 2, соцсети, \"проектировщик\" и т.п.) — вероятно органика/рекомендации, на CPL не влияют, но увеличивают общее число лидов за день.",
+    "why": "Рост CPL объясняется одновременным скачком расхода и CPC в двух платных каналах (Google Ads и Яндекс.Директ) без пропорционального роста конверсии в лид. В Google Ads выросла цена клика почти вдвое при сопоставимом количестве кликов — похоже на усиление ставок/конкуренции в аукционе или смену стратегии назначения ставок. В Яндекс.Директе резко вырос расход и визиты, но конверсия в лид упала до нуля — возможно, не сработали формы/целевые действия, либо трафик пришёл нецелевой (просмотры РСЯ выросли, но не конвертировались). Оба канала имеют флаг low_volume (мало лидов в базе за 28 дней), поэтому делать категоричные выводы о \"поломке\" рано, нужно смотреть продолжение тренда еще 1-2 дня.",
     "actions": [
-      "Проверить Яндекс.Директ (Поиск + РСЯ): потратили 4 560₸ без единого лида — посмотреть ключевые слова, объявления и посадочную страницу, при повторении 0 лидов 2+ дня подряд — приостановить до разбора.",
-      "По Google Ads 1 (Поиск) расход вырос до 22 597₸ (против среднего ~17-20 тыс₸) — свериться, не произошло ли случайного повышения ставок/бюджета агентством.",
-      "Разобраться, почему общий CR упал с 10,7% до 8,0% при стабильном трафике — проверить работоспособность форм заявок и скорость обработки лидов колл-центром.",
-      "Уточнить природу источников 'boilers google yandex ads', 'whatsapp', 'outgoing calls', 'Facebook 2' — они дают лиды с CPL=0, убедиться что расходы по ним корректно размечены в Roistat (не теряется реальный бюджет)."
+      "Проверить в Google Ads 1 (Поиск) вчерашние изменения ставок/назначения ставок — не включилась ли автостратегия на повышение CPC без согласования",
+      "Проверить в Яндекс.Директ целевые действия/коллтрекинг — почему при росте визитов (95 против ~72 обычно) конверсия в лид упала до нуля, возможна техническая проблема с формой или квиз на посадочной",
+      "Сверить качество трафика РСЯ в Яндекс.Директе (942₸ на 83 визита) — не фрод ли / не нецелевые показы",
+      "Посмотреть поисковые запросы и объявления Google Ads за вчера на предмет нецелевых/дорогих ключей, которые могли взвинтить CPC",
+      "Отследить канал 'Некорректно настроенная интеграция' (nosource-proxylead, 1 лид) — требует технической проверки трекинга, не связано с рекламой напрямую"
     ],
     "agency_questions": [
-      "Почему вчера расход по Яндекс.Директ (4 560₸) не принёс ни одного лида — меняли ли настройки кампаний/ставок за последние 2 дня?",
-      "Чем объясняется рост расхода по Google Ads 1 до 22 597₸ против обычных 17-20 тыс₸/день — ручная корректировка бюджета или автостратегия?",
-      "Есть ли изменения в посадочных страницах или форме заявки, которые могли повлиять на конверсию сайта (CR упал с 10,7% до 8,0%)?",
-      "Корректно ли размечены в Roistat источники без расхода (whatsapp, outgoing calls, Facebook 2, boilers google yandex ads) — не теряются ли туда реальные рекламные затраты?"
+      "Почему в Google Ads 1 вчера почти в 2 раза вырос CPC при сопоставимом количестве кликов — меняли ли ставки или стратегию?",
+      "Почему в Яндекс.Директ при росте визитов и расхода не было ни одного лида — проверяли ли работу форм/целей на посадочной вчера?",
+      "Какие ключевые слова/объявления дали основной расход в Google Ads вчера, есть ли среди них нецелевые?",
+      "Планируете ли корректировать ставки/бюджеты сегодня, чтобы вернуть CPL к уровню позавчера (~2 700₸)?"
     ]
   },
   "alerts": [
-    "Лиды упали на 23.1% (10 против 13).",
-    "CPL вырос на 45.7% (с 1863 до 2716 ₸).",
-    "«Яндекс.Директ» потратил 4560 ₸ без единого лида.",
-    "Лиды с начала месяца отстают от плана: 153 при ожидаемых ~297 на 23-й день месяца (план на весь месяц — 400)."
+    "CPL вырос на 41.1% (с 2717 до 3834 ₸).",
+    "CPC вырос на 47.0% (с 217 до 319 ₸).",
+    "«Яндекс.Директ» потратил 15635 ₸ без единого лида.",
+    "Лиды с начала месяца отстают от плана: 165 при ожидаемых ~310 на 24-й день месяца (план на весь месяц — 400)."
   ],
   "month_to_date": {
     "totals": {
-      "leads": 153,
-      "cost": 619397.3189999999,
-      "visits": 2928,
-      "impressions": 288546,
-      "clicks": 2343,
-      "cpl": 4048.348490196078,
-      "ctr": 1.0147428832837746,
-      "cpc": 211.542800204918,
-      "cr": 5.225409836065574
+      "leads": 165,
+      "cost": 665401.013,
+      "visits": 3071,
+      "impressions": 299370,
+      "clicks": 2467,
+      "cpl": 4032.7334121212125,
+      "ctr": 1.025820890536794,
+      "cpc": 216.672423640508,
+      "cr": 5.372842722240312
     },
-    "days_elapsed": 23,
+    "days_elapsed": 24,
     "days_in_month": 31,
     "leads_target": 400,
     "budget_target": 8000000
